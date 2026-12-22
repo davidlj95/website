@@ -19,7 +19,7 @@ describe('GiftsPageComponent', () => {
 
   it('should contain link to gift preferences', () => {
     const giftPreferencesAnchorElement = fixture.debugElement.query(
-      By.css('a[href="https://www.giftster.com/preferences/1747782/"]'),
+      By.css('a[href="https://www.giftster.com/preferences/34f08ba7/"]'),
     )
 
     expect(giftPreferencesAnchorElement).not.toBeNull()
